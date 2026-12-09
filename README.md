@@ -55,12 +55,20 @@
 | [`form.php`](LAB7/LAB7.1/form.php) | ฟอร์มที่มี text, password, select, radio, checkbox (`interest[]`) และ textarea |
 | [`result.php`](LAB7/LAB7.1/result.php) | รับค่าด้วย `$_POST` และ `$_REQUEST`, แสดงค่าจาก checkbox ด้วย `implode()`, กัน XSS ด้วย `htmlspecialchars()` |
 
+| ฟอร์ม | ผลลัพธ์หลังกด Submit |
+|---|---|
+| <img src="LAB7/LAB7.1/1-form.png" width="400" /> | <img src="LAB7/LAB7.1/2-result.png" width="400" /> |
+
 ### LAB7.2 — จำชื่อผู้ใช้ด้วย Session
 
 | ไฟล์ | สิ่งที่ฝึก |
 |---|---|
 | [`login.php`](LAB7/LAB7.2/login.php) | ฟอร์มกรอกชื่อผู้ใช้ |
 | [`welcome.php`](LAB7/LAB7.2/welcome.php) | `session_start()` เก็บชื่อไว้ใน `$_SESSION` ปิดเบราว์เซอร์แล้วค่าจะหาย |
+
+| หน้า login | หลังเข้าสู่ระบบ | ปิดเบราว์เซอร์แล้วเปิดใหม่ |
+|---|---|---|
+| <img src="LAB7/LAB7.2/1-login.png" width="260" /> | <img src="LAB7/LAB7.2/2-welcome.png" width="260" /> | <img src="LAB7/LAB7.2/3-after-reopen.png" width="260" /> |
 
 ### LAB7.3 — จำชื่อผู้ใช้ด้วย Cookie
 
@@ -70,6 +78,10 @@
 | [`save.php`](LAB7/LAB7.3/save.php) | `setcookie()` อายุ 1 ชั่วโมง แล้ว redirect ด้วย `header("Location: ...")` |
 | [`welcome.php`](LAB7/LAB7.3/welcome.php) | อ่านค่าจาก `$_COOKIE` ปิดเบราว์เซอร์แล้วค่ายังอยู่ มีปุ่ม Logout |
 | [`logout.php`](LAB7/LAB7.3/logout.php) | ลบคุกกี้โดยตั้งเวลาหมดอายุเป็นอดีต |
+
+| หน้า login | หลังเข้าสู่ระบบ | หลังกด Logout |
+|---|---|---|
+| <img src="LAB7/LAB7.3/1-login.png" width="260" /> | <img src="LAB7/LAB7.3/2-welcome.png" width="260" /> | <img src="LAB7/LAB7.3/3-after-logout.png" width="260" /> |
 
 > 💡 **Session ต่างจาก Cookie อย่างไร:** Session เก็บค่าไว้ฝั่งเซิร์ฟเวอร์และหายเมื่อปิดเบราว์เซอร์ ส่วน Cookie เก็บไว้ในเบราว์เซอร์และอยู่จนกว่าจะหมดอายุ
 
