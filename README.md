@@ -85,6 +85,29 @@
 
 > 💡 **Session ต่างจาก Cookie อย่างไร:** Session เก็บค่าไว้ฝั่งเซิร์ฟเวอร์และหายเมื่อปิดเบราว์เซอร์ ส่วน Cookie เก็บไว้ในเบราว์เซอร์และอยู่จนกว่าจะหมดอายุ
 
+## 📤 ส่วนที่ 4 — Include และ Upload File
+
+📂 โฟลเดอร์ [`LAB8/`](LAB8/)
+
+| ไฟล์ | สิ่งที่ฝึก |
+|---|---|
+| [`home.php`](LAB8/home.php) | หน้าแรกธีม 5 เกาะในไทย ดึงเมนูมาแสดงด้วย `include()` |
+| [`include.php`](LAB8/include.php) | เมนูลิงก์ไปเว็บไซต์ของ 5 สถานที่, หน้า Gallery และ Social Media |
+| [`gallery.php`](LAB8/gallery.php) | ฟอร์มอัปโหลดไฟล์ด้วย `enctype="multipart/form-data"` |
+| [`upload.php`](LAB8/upload.php) | ตรวจไฟล์ซ้ำ, ขนาดไม่เกิน 50 KB, นามสกุล แล้วเก็บไฟล์ด้วย `move_uploaded_file()` |
+
+| หน้าแรก | หน้า Gallery |
+|---|---|
+| <img src="LAB8/1-home.png" width="400" /> | <img src="LAB8/2-gallery.png" width="400" /> |
+
+| อัปโหลดสำเร็จ | ไฟล์ซ้ำ |
+|---|---|
+| <img src="LAB8/3-upload-success.png" width="400" /> | <img src="LAB8/4-upload-duplicate.png" width="400" /> |
+
+| นามสกุลไม่ถูกต้อง | ขนาดเกิน 50 KB |
+|---|---|
+| <img src="LAB8/5-upload-type.png" width="400" /> | <img src="LAB8/6-upload-size.png" width="400" /> |
+
 ## ▶️ วิธีเปิดดู
 
 **HTML:** ดับเบิลคลิกไฟล์ `index.html` เปิดในเบราว์เซอร์ได้เลย
@@ -101,6 +124,7 @@ php -S localhost:8000
 - http://localhost:8000/LAB7/LAB7.1/form.php
 - http://localhost:8000/LAB7/LAB7.2/login.php
 - http://localhost:8000/LAB7/LAB7.3/login.php
+- http://localhost:8000/LAB8/home.php
 
 หรือใช้ [Laragon](https://laragon.org/) / [XAMPP](https://www.apachefriends.org/) วางโฟลเดอร์ไว้ใน `www` / `htdocs`
 

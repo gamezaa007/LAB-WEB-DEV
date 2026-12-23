@@ -1,0 +1,43 @@
+.place-box {
+    max-width: 520px;
+    margin: 40px 20px;
+    padding: 28px;
+    background: rgba(255, 255, 255, 0.93);
+    color: #222;
+    border-radius: 10px;
+    font-size: 18px;
+    line-height: 1.6;
+}
+.place-box h1 {
+    display: block;
+    margin: 0;
+    font-size: 44px;
+    line-height: 1.3;
+}
+.place-box h2 {
+    margin: 18px 0 4px;
+    font-size: 20px;
+}
+.place-box ul {
+    margin: 0;
+    padding-left: 22px;
+}
+.province {
+    margin-bottom: 12px;
+    color: #0b6b74;
+    font-weight: bold;
+}
+@media (max-width: 600px) {
+    .row {
+        flex-direction: column-reverse;
+    }
+    .column-right {
+        margin-top: 0;
+        padding: 0 16px;
+        background: rgba(0, 35, 50, 0.8);
+        border-radius: 10px;
+    }
+    .column-bottom {
+        margin-top: 230px;
+    }
+}
