@@ -1,0 +1,26 @@
+name: PHP Check
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: ดึงโค้ด
+        uses: actions/checkout@v4
+
+      - name: เวอร์ชัน PHP
+        run: php -v
+
+      - name: ตรวจ syntax ไฟล์ PHP ทุกไฟล์
+        run: find . -name '*.php' -print0 | xargs -0 -n1 php -l
+
+      - name: ทดสอบ LAB8 (เปิดหน้าเว็บและอัปโหลดไฟล์)
+        run: bash .github/scripts/test-lab8.sh

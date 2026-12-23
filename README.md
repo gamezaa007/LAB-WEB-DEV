@@ -8,6 +8,8 @@
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 
+[![PHP Check](https://github.com/gamezaa007/LAB-WEB-DEV/actions/workflows/php-check.yml/badge.svg?branch=main)](https://github.com/gamezaa007/LAB-WEB-DEV/actions/workflows/php-check.yml)
+
 </div>
 
 ---
